@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#591B6E"/><stop offset="55%" stop-color="#8B194D"/><stop offset="100%" stop-color="#1B1013"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <path d="M0 80 Q225 160 450 80 T900 80" stroke="#E7C36F" stroke-width="3" fill="none" opacity=".7"/>
+  <circle cx="150" cy="115" r="10" fill="#FFF3DD"/><circle cx="300" cy="118" r="12" fill="#E7C36F"/>
+  <circle cx="450" cy="80" r="14" fill="#FFF3DD"/><circle cx="600" cy="118" r="12" fill="#E7C36F"/><circle cx="750" cy="115" r="10" fill="#FFF3DD"/>
+  <circle cx="450" cy="290" r="130" fill="rgba(231,195,111,0.14)" stroke="#E7C36F" stroke-width="2"/>
+  <text x="450" y="535" text-anchor="middle" fill="#F3DCA6" font-family="Georgia, serif" font-size="36" font-style="italic">Sangeet Night</text>
+</svg>

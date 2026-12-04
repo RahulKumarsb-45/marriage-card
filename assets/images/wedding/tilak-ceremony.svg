@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8B1933"/><stop offset="55%" stop-color="#570B18"/><stop offset="100%" stop-color="#24080E"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <path d="M160 560 L160 220 Q450 60 740 220 L740 560" fill="none" stroke="#E7C36F" stroke-width="4" opacity=".7"/>
+  <circle cx="450" cy="270" r="110" fill="rgba(231,195,111,0.16)" stroke="#E7C36F" stroke-width="2"/>
+  <path d="M450 190 C475 230 475 270 450 290 C425 270 425 230 450 190 Z" fill="#FFD54F"/>
+  <path d="M360 305 Q450 355 540 305 Z" fill="#C69A45" stroke="#FFF3DD" stroke-width="2"/>
+  <text x="450" y="475" text-anchor="middle" fill="#F3DCA6" font-family="Georgia, serif" font-size="38" font-style="italic">Tilak Ceremony · New Delhi</text>
+  <text x="450" y="525" text-anchor="middle" fill="#E7C36F" font-family="sans-serif" font-size="20" letter-spacing="4">17 APRIL 2027 · 2:00 PM</text>
+</svg>

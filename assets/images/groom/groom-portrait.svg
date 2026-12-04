@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs><radialGradient id="g" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#720F26"/><stop offset="65%" stop-color="#570B18"/><stop offset="100%" stop-color="#1B1013"/></radialGradient></defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="400" cy="360" r="240" fill="none" stroke="#E7C36F" stroke-width="2" opacity=".45"/>
+  <path d="M320 260 Q400 180 480 260 L470 300 Q400 265 330 300 Z" fill="#C69A45" stroke="#FFF3DD" stroke-width="2"/>
+  <path d="M400 175 L415 220 L400 235 L385 220 Z" fill="#E7C36F"/>
+  <path d="M250 820 L310 440 Q400 410 490 440 L550 820 Z" fill="#FFF3DD" stroke="#C69A45" stroke-width="3" opacity=".9"/>
+  <path d="M340 440 Q400 540 460 440" stroke="#8B1933" stroke-width="16" fill="none"/>
+  <text x="400" y="910" text-anchor="middle" fill="#F3DCA6" font-family="Georgia, serif" font-size="34" font-style="italic">The Royal Groom</text>
+</svg>

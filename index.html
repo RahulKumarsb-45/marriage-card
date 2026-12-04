@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shresth &amp; Shreya · Royal Wedding Invitation</title>
+  <meta name="description" content="Royal Indian Wedding Invitation for Shresth Kumar &amp; Shreya Singh — Together with their families.">
+  <meta name="theme-color" content="#570B18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body class="lock">
+  <!-- Decorative Layer: Royal Mandala Glow, Roses & Marigolds -->
+  <div class="decor-layer" aria-hidden="true">
+    <div class="bg-bokeh"></div>
+    <div class="mandala-bg"></div>
+    <div class="rose a"></div>
+    <div class="rose b"></div>
+    <div class="rose c"></div>
+    <div class="rose d"></div>
+    <div class="garland l1"></div>
+    <div class="garland l2"></div>
+    <div class="garland l3"></div>
+    <div class="garland l4"></div>
+  </div>
+
+  <!-- 1. OPENING SCREEN: 3D BURGUNDY VELVET WEDDING BOOK -->
+  <div id="cover" role="button" tabindex="0" aria-label="Tap to open wedding invitation book">
+    <div class="stage">
+      <div class="book">
+        <div class="pg"></div>
+        <div class="front">
+          <div class="cover-frame">
+            <span class="corner-orn tl" aria-hidden="true">✦</span>
+            <span class="corner-orn tr" aria-hidden="true">✦</span>
+            <span class="corner-orn bl" aria-hidden="true">✦</span>
+            <span class="corner-orn br" aria-hidden="true">✦</span>
+            <div class="medal" aria-hidden="true">
+              <svg viewBox="0 0 64 64" class="ganesh-svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M32 10c-3 0-5 2-5 4.5 0 2 1.5 3.5 3 4-4.5 1-8 4.8-8 9.5 0 3.2 1.6 6 4 7.7-.6 2.3-1 4.8-1 7.3 0 5 3.5 8.5 7 8.5 2.4 0 4.2-1.4 4.2-3.4 0-1.6-1.2-2.8-2.6-2.8-1.2 0-2 .8-2 1.8"/>
+                <path d="M34 18.5c4.5 1 8 4.8 8 9.5 0 3.2-1.6 6-4 7.7"/>
+                <path d="M22 25c-4.5-.5-7.5 2.5-7.5 6.5 0 3.5 2.5 6 6.5 6"/>
+                <path d="M42 25c4.5-.5 7.5 2.5 7.5 6.5 0 3.5-2.5 6-6.5 6"/>
+                <path d="M28 14c1.2-2 2.6-3.2 4-3.2s2.8 1.2 4 3.2"/>
+                <circle cx="29" cy="26" r="1" fill="currentColor"/>
+                <circle cx="35" cy="26" r="1" fill="currentColor"/>
+                <path d="M26 49c2.5 2 9.5 2 12 0"/>
+              </svg>
+            </div>
+            <div class="pf cover-couple">Shresth <span class="heart" aria-hidden="true">❤️</span> Shreya</div>
+            <div class="cover-divider" aria-hidden="true"></div>
+            <div class="cover-hindi" lang="hi">शुभ विवाह स्नेह निमंत्रण</div>
+            <small>A ROYAL WEDDING INVITATION</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="hint" aria-live="polite">
+      <div class="spin" id="spin"></div>
+      <span id="hintTxt">Loading royal invitation…</span>
+    </div>
+  </div>
+
+  <!-- Single Audio Element for Playlist -->
+  <audio id="aud" preload="metadata"></audio>
+
+  <!-- PREMIUM CIRCULAR MUSIC PLAYER & PLAYLIST PANEL -->
+  <div class="music-widget" id="musicWidget">
+    <div class="music-panel" id="musicPanel" role="dialog" aria-label="Wedding Music Player" hidden>
+      <div class="mp-header">
+        <div>
+          <div class="mp-couple">Shresth ❤️ Shreya</div>
+          <div class="mp-sub">Wedding Special Music</div>
+        </div>
+        <button type="button" class="mp-close" id="mpClose" aria-label="Minimize music player">✕</button>
+      </div>
+
+      <div class="mp-now">
+        <div class="mp-title" id="mpTitle">Select a song</div>
+        <div class="mp-state" id="mpState">Ready to play</div>
+      </div>
+
+      <div class="mp-progress-wrap">
+        <span class="mp-time" id="mpCurr">0:00</span>
+        <input type="range" id="mpSeek" min="0" max="100" value="0" aria-label="Song progress">
+        <span class="mp-time" id="mpDur">0:00</span>
+      </div>
+
+      <div class="mp-controls">
+        <button type="button" class="mp-icon-btn" id="mpShuffle" aria-label="Toggle shuffle" aria-pressed="false" title="Shuffle">🔀</button>
+        <button type="button" class="mp-icon-btn" id="mpPrev" aria-label="Previous song" title="Previous">⏮</button>
+        <button type="button" class="mp-play-btn" id="mpPlay" aria-label="Play or pause">▶</button>
+        <button type="button" class="mp-icon-btn" id="mpNext" aria-label="Next song" title="Next">⏭</button>
+        <button type="button" class="mp-icon-btn" id="mpRepeat" aria-label="Toggle repeat" aria-pressed="false" title="Repeat">🔁</button>
+      </div>
+
+      <div class="mp-vol-row">
+        <span aria-hidden="true">🔊</span>
+        <input type="range" id="volRange" min="0" max="100" value="70" aria-label="Music volume">
+      </div>
+
+      <div class="mp-playlist" id="mpPlaylist" role="list" aria-label="Wedding playlist"></div>
+    </div>
+
+    <div class="music-fab-row">
+      <button type="button" class="music-quick-toggle" id="muQuick" aria-label="Play or pause music" title="Play / Pause">▶</button>
+      <button type="button" class="music-fab" id="muFab" aria-label="Open wedding music player" aria-expanded="false">
+        <span class="fab-waves" aria-hidden="true"></span>
+        <span class="fab-note" aria-hidden="true">♪</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <main id="main">
+    <!-- 2. HERO: BRIDE & GROOM INTRODUCTION -->
+    <section class="first" aria-label="Bride and Groom Introduction">
+      <div class="arch" aria-hidden="true">
+        <i></i>
+        <div class="arch-veil"></div>
+      </div>
+      <div class="medal s" aria-hidden="true">
+        <svg viewBox="0 0 64 64" class="ganesh-svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 10c-3 0-5 2-5 4.5 0 2 1.5 3.5 3 4-4.5 1-8 4.8-8 9.5 0 3.2 1.6 6 4 7.7-.6 2.3-1 4.8-1 7.3 0 5 3.5 8.5 7 8.5 2.4 0 4.2-1.4 4.2-3.4 0-1.6-1.2-2.8-2.6-2.8-1.2 0-2 .8-2 1.8"/>
+          <path d="M34 18.5c4.5 1 8 4.8 8 9.5 0 3.2-1.6 6-4 7.7"/>
+          <path d="M22 25c-4.5-.5-7.5 2.5-7.5 6.5 0 3.5 2.5 6 6.5 6"/>
+          <path d="M42 25c4.5-.5 7.5 2.5 7.5 6.5 0 3.5-2.5 6-6.5 6"/>
+          <circle cx="29" cy="26" r="1" fill="currentColor"/>
+          <circle cx="35" cy="26" r="1" fill="currentColor"/>
+          <path d="M26 49c2.5 2 9.5 2 12 0"/>
+        </svg>
+      </div>
+      <div class="tiny hero-eyebrow">Together with their families</div>
+
+      <h1 class="couple-heading">
+        <span class="nm" id="gN"></span>
+        <span class="sr-only-sep"> &amp; </span>
+      </h1>
+      <div class="tiny rel-label" id="gS"></div>
+      <div class="par" id="gP"></div>
+
+      <div class="amp" aria-hidden="true">&amp;</div>
+
+      <div class="nm pf" id="bN" role="heading" aria-level="1"></div>
+      <div class="tiny rel-label" id="bS"></div>
+      <div class="par" id="bP"></div>
+
+      <div class="inv r" id="invL">request the pleasure of your company at their wedding celebrations</div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="tiny">Explore Invitation</span>
+        <div class="arrow">⌄</div>
+      </div>
+    </section>
+
+    <!-- 2. SAVE THE DATE – PULLABLE GOLDEN TASSEL -->
+    <section id="saveDateSec" class="royal-band" aria-labelledby="saveDateTitle">
+      <div class="sd-watermark" aria-hidden="true">Save the Date</div>
+      <div class="tiny gold-txt r">Save the date · शुभ विवाह</div>
+      <h2 class="r gold-heading" id="saveDateTitle">Pull the Royal Tassel</h2>
+
+      <div class="sc r">
+        <div class="rod" aria-hidden="true"></div>
+        <div id="paper" aria-hidden="true">
+          <div class="in2">
+            <div class="paper-inner-border" aria-hidden="true"></div>
+            <span class="paper-corner tl" aria-hidden="true">✿</span>
+            <span class="paper-corner tr" aria-hidden="true">✿</span>
+            <span class="paper-corner bl" aria-hidden="true">✿</span>
+            <span class="paper-corner br" aria-hidden="true">✿</span>
+            <div class="medal s medal-sm" aria-hidden="true">
+              <svg viewBox="0 0 64 64" class="ganesh-svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M32 10c-3 0-5 2-5 4.5 0 2 1.5 3.5 3 4-4.5 1-8 4.8-8 9.5 0 3.2 1.6 6 4 7.7-.6 2.3-1 4.8-1 7.3 0 5 3.5 8.5 7 8.5 2.4 0 4.2-1.4 4.2-3.4 0-1.6-1.2-2.8-2.6-2.8-1.2 0-2 .8-2 1.8"/>
+                <path d="M34 18.5c4.5 1 8 4.8 8 9.5 0 3.2-1.6 6-4 7.7"/>
+                <path d="M22 25c-4.5-.5-7.5 2.5-7.5 6.5 0 3.5 2.5 6 6.5 6"/>
+                <path d="M42 25c4.5-.5 7.5 2.5 7.5 6.5 0 3.5-2.5 6-6.5 6"/>
+                <circle cx="29" cy="26" r="1" fill="currentColor"/>
+                <circle cx="35" cy="26" r="1" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="tiny" id="sdBadge"></div>
+            <div class="tiny" id="sdDay"></div>
+            <div class="big" id="sdD"></div>
+            <div class="pf sd-month" id="sdM"></div>
+            <div class="tiny" id="sdY"></div>
+            <div class="par" id="sdP"></div>
+          </div>
+        </div>
+        <div class="rod-wrap">
+          <div class="rod" aria-hidden="true"></div>
+          <div id="tas" role="button" tabindex="0" aria-label="Pull or tap tassel to reveal save the date">
+            <span class="tas-cap" aria-hidden="true"></span>
+            <b></b>
+          </div>
+          <div id="finger" aria-hidden="true">👆</div>
+        </div>
+      </div>
+
+      <div class="cap" id="capt">Drag or tap the golden tassel to reveal</div>
+
+      <div id="cd" aria-live="polite">
+        <div id="cdn"></div>
+        <p class="cd-note gold-txt" id="cdNote"></p>
+        <div class="btn-group">
+          <button class="btn f gold-btn" type="button" id="cal">Add to calendar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FOUR-PAGE INTERACTIVE WEDDING INVITATION CARD -->
+    <section id="patrikaSec" aria-labelledby="patrikaTitle">
+      <div class="tiny r" lang="hi">शुभ विवाह पत्रिका</div>
+      <h2 class="r" id="patrikaTitle">Traditional Four-Page Invitation</h2>
+      <div class="ornament-divider r" aria-hidden="true"><span>✦ ☸ ✦</span></div>
+
+      <div class="patrika-shell r">
+        <div class="patrika-tabs" role="tablist" aria-label="Invitation pages">
+          <button type="button" class="ptab active" role="tab" aria-selected="true" data-page="0">Page 1 · Cover</button>
+          <button type="button" class="ptab" role="tab" aria-selected="false" data-page="1">Page 2 · Invite</button>
+          <button type="button" class="ptab" role="tab" aria-selected="false" data-page="2">Page 3 · Family</button>
+          <button type="button" class="ptab" role="tab" aria-selected="false" data-page="3">Page 4 · Blessings</button>
+        </div>
+
+        <div class="patrika-viewport" id="patrikaViewport">
+          <article class="patrika-page active" data-index="0">
+            <div class="patrika-inner">
+              <div class="patrika-shloka" lang="hi">॥ श्री गणेशाय नमः ॥</div>
+              <div class="medal" aria-hidden="true">
+                <svg viewBox="0 0 64 64" class="ganesh-svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M32 10c-3 0-5 2-5 4.5 0 2 1.5 3.5 3 4-4.5 1-8 4.8-8 9.5 0 3.2 1.6 6 4 7.7-.6 2.3-1 4.8-1 7.3 0 5 3.5 8.5 7 8.5 2.4 0 4.2-1.4 4.2-3.4 0-1.6-1.2-2.8-2.6-2.8-1.2 0-2 .8-2 1.8"/>
+                  <path d="M34 18.5c4.5 1 8 4.8 8 9.5 0 3.2-1.6 6-4 7.7"/>
+                  <path d="M22 25c-4.5-.5-7.5 2.5-7.5 6.5 0 3.5 2.5 6 6.5 6"/>
+                  <path d="M42 25c4.5-.5 7.5 2.5 7.5 6.5 0 3.5-2.5 6-6.5 6"/>
+                  <circle cx="29" cy="26" r="1" fill="currentColor"/>
+                  <circle cx="35" cy="26" r="1" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="pf patrika-names">Shresth <span class="gold-txt">❤️</span> Shreya</div>
+              <div class="patrika-hindi-big" lang="hi">शुभ विवाह स्नेह निमंत्रण</div>
+              <p class="patrika-sub">With the blessings of elders and the warmth of our loved ones, we invite you to bless this sacred union.</p>
+            </div>
+          </article>
+
+          <article class="patrika-page" data-index="1">
+            <div class="patrika-inner">
+              <div class="tiny gold-txt">पावन आमंत्रण · Sacred Invitation</div>
+              <h3 class="patrika-h3" lang="hi">मांगलिक कार्यक्रम</h3>
+              <div class="patrika-detail-box">
+                <p><strong>Groom:</strong> <span id="p2Groom"></span></p>
+                <p class="p-sub" id="p2GParents"></p>
+                <div class="mini-amp">&amp;</div>
+                <p><strong>Bride:</strong> <span id="p2Bride"></span></p>
+                <p class="p-sub" id="p2BParents"></p>
+              </div>
+              <div class="patrika-ceremony-pill">
+                <span><strong>Shubh Vivaah · Wedding &amp; Pheras:</strong> Saturday, 24 April 2027 · 8:15 PM</span>
+                <span><strong>Venue:</strong> Shagun Vatika, Vasant Kunj, New Delhi</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="patrika-page" data-index="2">
+            <div class="patrika-inner">
+              <div class="tiny gold-txt" lang="hi">दर्शनाभिलाषी एवं स्वागतकर्ता</div>
+              <h3 class="patrika-h3">Family &amp; Blessings</h3>
+              <div id="patrikaFam" class="patrika-fam-list"></div>
+            </div>
+          </article>
+
+          <article class="patrika-page" data-index="3">
+            <div class="patrika-inner">
+              <div class="tiny gold-txt" lang="hi">स्नेहाकांक्षी</div>
+              <h3 class="patrika-h3">With Warmest Regards</h3>
+              <p class="patrika-quote" lang="hi">“आपकी स्नेहिल उपस्थिति हमारे इस मांगलिक अवसर की शोभा बढ़ाएगी।”</p>
+              <p class="patrika-sub">Your gracious presence and blessings mean the world to our families.</p>
+              <div class="patrika-venue-box">
+                <strong id="p4Venue"></strong>
+                <span id="p4Addr"></span>
+              </div>
+              <div class="pf patrika-sign" id="p4Close"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="patrika-controls">
+          <button type="button" class="btn patrika-btn" id="prevPage" aria-label="Previous invitation page">‹ Prev Page</button>
+          <span class="page-counter" id="pageCounter">1 / 4</span>
+          <button type="button" class="btn f patrika-btn" id="nextPage" aria-label="Next invitation page">Next Page ›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WEDDING EVENTS – ALL 7 INTERACTIVE CARDS -->
+    <section id="eventsSec" class="royal-band" aria-labelledby="eventsTitle">
+      <div class="tiny gold-txt r">Wedding festivities · मांगलिक उत्सव</div>
+      <h2 class="r gold-heading" id="eventsTitle">Ceremonies &amp; Celebrations</h2>
+      <p class="sec-lead r">Tap any celebration card below to explore full ceremony timings, dress code, and invitation details.</p>
+      <div class="events-grid" id="ev" role="region" aria-label="Interactive wedding events"></div>
+    </section>
+
+    <!-- 6. GRAND RECEPTION HIGHLIGHT -->
+    <section id="receptionSec" class="royal-band" aria-labelledby="recTitle">
+      <div class="rec r">
+        <span class="fl x" aria-hidden="true">🌸</span>
+        <span class="fl y" aria-hidden="true">🌹</span>
+        <i class="sp" style="left:16%;top:14%" aria-hidden="true"></i>
+        <i class="sp" style="left:80%;top:22%;animation-delay:-.7s" aria-hidden="true"></i>
+        <i class="sp" style="left:30%;top:80%;animation-delay:-1.2s" aria-hidden="true"></i>
+        <i class="sp" style="left:70%;top:70%;animation-delay:-.3s" aria-hidden="true"></i>
+        <div class="tiny">You are invited to the</div>
+        <h2 id="recTitle">Grand Reception</h2>
+        <div class="rec-emblem" aria-hidden="true">🥂</div>
+        <div class="pf rec-date" id="rDate"></div>
+        <p class="rec-info" id="rInfo"></p>
+        <div class="rec-divider" aria-hidden="true"></div>
+        <div class="tiny rec-dress" id="rDress"></div>
+      </div>
+    </section>
+
+    <!-- 8. FAMILY & BLESSINGS -->
+    <section id="familySec" aria-labelledby="famTitle">
+      <div class="tiny r">With blessings</div>
+      <h2 class="r" id="famTitle">Eagerly Awaiting You</h2>
+      <div id="fam" class="r fam-wrap"></div>
+    </section>
+
+    <!-- 9. LOCATION & DIRECTIONS -->
+    <section id="locationSec" class="royal-band" aria-labelledby="locTitle">
+      <div class="tiny gold-txt r">Location · विवाह स्थल</div>
+      <h2 class="r gold-heading" id="locTitle">How to Reach</h2>
+      <a class="map r" id="mapA" target="_blank" rel="noopener noreferrer" aria-label="Open venue location in Google Maps">
+        <div class="map-canvas">
+          <svg viewBox="0 0 300 170" role="img" aria-label="Illustrated map to venue">
+            <rect width="300" height="170" fill="#f5ebe1"/>
+            <ellipse cx="90" cy="60" rx="52" ry="22" fill="#dce7e2"/>
+            <path d="M0 120 Q80 90 150 120 T300 100" stroke="#e6d7c5" stroke-width="12" fill="none"/>
+            <path d="M120 0 Q145 75 190 170" stroke="#e9dccb" stroke-width="8" fill="none"/>
+            <path class="route" d="M24 140 C80 100 120 150 170 100 S250 60 248 44" fill="none" stroke="#570B18" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="140" r="5.5" fill="#570B18"/>
+            <g class="pin">
+              <path d="M248 22c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#570B18"/>
+              <circle cx="248" cy="38" r="5.5" fill="#fff"/>
+            </g>
+          </svg>
+          <div class="map-pill">
+            <strong id="mapPinName"></strong>
+            <span>Tap to open in Maps</span>
+          </div>
+        </div>
+        <div class="pf venue-name" id="vN"></div>
+        <div class="venue-addr" id="vA"></div>
+      </a>
+      <div class="btn-group">
+        <a class="btn f gold-btn" id="dir" target="_blank" rel="noopener noreferrer">Get directions</a>
+        <button class="btn gold-outline-btn" type="button" id="cp">Copy address</button>
+      </div>
+    </section>
+
+    <!-- 10. RSVP -->
+    <section id="rsvpSec" aria-labelledby="rsvpTitle">
+      <div class="tiny r">Kindly respond</div>
+      <h2 class="r" id="rsvpTitle">Will You Join Us?</h2>
+      <p class="sec-lead dark-lead r">Let us know your presence so we can welcome you warmly.</p>
+      <div class="btn-group r">
+        <a class="btn f" id="rsvp" target="_blank" rel="noopener noreferrer">RSVP on WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- 11. FOOTER BLESSING -->
+    <section class="foot" aria-label="Wedding Blessing">
+      <div class="medal s foot-medal" aria-hidden="true">
+        <svg viewBox="0 0 64 64" class="ganesh-svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 10c-3 0-5 2-5 4.5 0 2 1.5 3.5 3 4-4.5 1-8 4.8-8 9.5 0 3.2 1.6 6 4 7.7-.6 2.3-1 4.8-1 7.3 0 5 3.5 8.5 7 8.5 2.4 0 4.2-1.4 4.2-3.4 0-1.6-1.2-2.8-2.6-2.8-1.2 0-2 .8-2 1.8"/>
+          <path d="M34 18.5c4.5 1 8 4.8 8 9.5 0 3.2-1.6 6-4 7.7"/>
+          <path d="M22 25c-4.5-.5-7.5 2.5-7.5 6.5 0 3.5 2.5 6 6.5 6"/>
+          <path d="M42 25c4.5-.5 7.5 2.5 7.5 6.5 0 3.5-2.5 6-6.5 6"/>
+          <circle cx="29" cy="26" r="1" fill="currentColor"/>
+          <circle cx="35" cy="26" r="1" fill="currentColor"/>
+          <path d="M26 49c2.5 2 9.5 2 12 0"/>
+        </svg>
+      </div>
+      <div class="par r shloka" lang="hi">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</div>
+      <div class="pf r foot-title">We can't wait to celebrate with you</div>
+      <div class="par r foot-close" id="close"></div>
+    </section>
+  </main>
+
+  <!-- EVENT DETAIL MODAL -->
+  <div class="modal-backdrop" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="emTitle" hidden>
+    <div class="modal-card event-modal-card">
+      <button type="button" class="modal-close" id="emClose" aria-label="Close event details">✕</button>
+      <div class="em-hero">
+        <img id="emImg" src="" alt="">
+        <div class="em-hero-grad" aria-hidden="true"></div>
+        <span class="em-status-badge" id="emStatus"></span>
+        <div class="em-hero-title">
+          <div class="em-hindi" id="emHindi" lang="hi"></div>
+          <h3 id="emTitle"></h3>
+        </div>
+      </div>
+      <div class="em-body">
+        <p class="em-desc" id="emDesc"></p>
+        <div class="em-grid">
+          <div class="em-item"><span>Date &amp; Day</span><strong id="emDate"></strong></div>
+          <div class="em-item"><span>Timings</span><strong id="emTime"></strong></div>
+          <div class="em-item"><span>Venue</span><strong id="emVenue"></strong></div>
+          <div class="em-item"><span>Address</span><strong id="emAddress"></strong></div>
+          <div class="em-item"><span>Dress Code</span><strong id="emDress"></strong></div>
+          <div class="em-item"><span>Instructions</span><strong id="emInst"></strong></div>
+        </div>
+        <div class="em-invite-box" id="emInvite"></div>
+        <div class="btn-group em-actions">
+          <a class="btn f gold-btn" id="emMapBtn" target="_blank" rel="noopener noreferrer" hidden>Open in Google Maps</a>
+          <button type="button" class="btn gold-outline-btn" id="emCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=6" defer></script>
+</body>
+</html>

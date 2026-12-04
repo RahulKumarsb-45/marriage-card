@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9C1B2B"/><stop offset="55%" stop-color="#570B18"/><stop offset="100%" stop-color="#1B1013"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <circle cx="450" cy="280" r="150" fill="rgba(231,195,111,0.12)" stroke="#E7C36F" stroke-width="2.5"/>
+  <circle cx="200" cy="160" r="45" fill="none" stroke="#E7C36F" stroke-width="1.5" stroke-dasharray="4 6" opacity=".6"/>
+  <circle cx="700" cy="160" r="45" fill="none" stroke="#E7C36F" stroke-width="1.5" stroke-dasharray="4 6" opacity=".6"/>
+  <text x="450" y="535" text-anchor="middle" fill="#F3DCA6" font-family="Georgia, serif" font-size="36" font-style="italic">Royal Baraat</text>
+</svg>

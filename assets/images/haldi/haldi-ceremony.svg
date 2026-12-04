@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E7A614"/><stop offset="55%" stop-color="#D47A08"/><stop offset="100%" stop-color="#570B18"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <g fill="#FFD54F" opacity=".85">
+    <circle cx="120" cy="50" r="24"/><circle cx="120" cy="105" r="24"/><circle cx="120" cy="160" r="24"/>
+    <circle cx="240" cy="40" r="20"/><circle cx="240" cy="90" r="20"/><circle cx="240" cy="140" r="20"/>
+    <circle cx="660" cy="40" r="20"/><circle cx="660" cy="90" r="20"/><circle cx="660" cy="140" r="20"/>
+    <circle cx="780" cy="50" r="24"/><circle cx="780" cy="105" r="24"/><circle cx="780" cy="160" r="24"/>
+  </g>
+  <ellipse cx="450" cy="410" rx="170" ry="52" fill="#C69A45" stroke="#FFF3DD" stroke-width="3"/>
+  <ellipse cx="450" cy="395" rx="140" ry="36" fill="#FFC107"/>
+  <circle cx="450" cy="240" r="110" fill="rgba(255,243,221,0.18)" stroke="#FFF3DD" stroke-width="1.5"/>
+  <text x="450" y="535" text-anchor="middle" fill="#FFF3DD" font-family="Georgia, serif" font-size="36" font-style="italic">Haldi Ceremony</text>
+</svg>

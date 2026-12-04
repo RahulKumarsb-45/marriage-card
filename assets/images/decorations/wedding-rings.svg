@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs><radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#720F26"/><stop offset="100%" stop-color="#1B1013"/></radialGradient></defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <circle cx="405" cy="280" r="95" fill="none" stroke="#E7C36F" stroke-width="14"/>
+  <circle cx="495" cy="280" r="95" fill="none" stroke="#F3DCA6" stroke-width="14"/>
+  <polygon points="495,165 512,185 495,205 478,185" fill="#FFF3DD"/>
+  <text x="450" y="495" text-anchor="middle" fill="#F3DCA6" font-family="Georgia, serif" font-size="34" font-style="italic">Two Souls, One Promise</text>
+</svg>

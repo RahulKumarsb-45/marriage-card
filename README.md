@@ -1,5 +1,7 @@
 # Shresth & Shreya — Wedding Invitation
 
+**Live Demo:** [marriage-card-omega-ten.vercel.app](https://marriage-card-omega-ten.vercel.app)
+
 A responsive, interactive Indian wedding invitation website featuring a 3D wine-and-gold opening book, pullable Save-the-Date tassel scroll, swipeable festivities & photo carousels, illustrated venue map, and WhatsApp RSVP.
 
 ## Project Structure
@@ -7,7 +9,7 @@ A responsive, interactive Indian wedding invitation website featuring a 3D wine-
 - `index.html` — Semantic HTML markup for all invitation sections
 - `styles.css` — Mobile-first responsive styles, fluid typography (`clamp()`), animations, and reduced-motion support
 - `script.js` — Configurable wedding data (`C`), 3D cover transition, tassel drag/tap, carousels, calendar `.ics` export, and audio fade-in
-- `netlify.toml` — Netlify static deployment configuration
+- `vercel.json` — Vercel static deployment configuration
 
 ## Customizing Wedding Details
 
